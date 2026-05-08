@@ -1,0 +1,2 @@
+# bliss-rabbitmq
+Bliss RabbitMQ
